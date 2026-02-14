@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+    <title> Wish you a very Happy Birthday Nanna... 💖  `love you love you love youuuuuuuu😘😘😘😘😘`</title>
+    <style>
+#intro {
+    position: fixed;
+    width: 100%;
+    height: 100vh;
+    background-image: url("bp.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+#intro::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4); /* change 0.4 to 0.5 if darker */
+}
+#intro h1,
+#intro button {
+    position: relative;
+    z-index: 2;
+}
+
+
+
+
+
+.birthday-text {
+    font-family: 'Great Vibes', cursive;
+    font-size: 65px;
+    color: #aecfde;  /* soft pink */
+    animation: floatText 3s ease-in-out infinite;
+}
+
+
+@keyframes floatText {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+        
+        body {
+            margin: 0;
+           font-family: 'Poppins', sans-serif !important;
+            background: linear-gradient(to right, #1f4078, #0b4342);
+            text-align: center;
+            overflow-x: hidden;
+        }
+
+        .card {
+            background: rgb(153, 190, 215);
+            padding: 40px;
+            margin: 50px auto;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(222, 216, 216, 0.2);
+            max-width: 600px;
+        }
+       
+ /* Change font of all text inside the birthday card */
+.card, 
+.card * {
+    font-family: 'Dancing Script', cursive !important;
+    font-size: 20px;
+}
+
+
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background-color: #ff4e80;
+            color: white;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        
+            #surprise {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: black;
+}
+
+.slideshow {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.slideshow img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+
+        
+
+        /* Floating hearts */
+        .heart {
+            position: fixed;
+            bottom: -20px;
+            color: red;
+            animation: floatUp 6s linear infinite;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(0); opacity: 1; }
+            100% { transform: translateY(-800px); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+   
+
+<!-- 💛 CUSTOMIZE HERE 💛 -->
+<script>
+const name = "Bangaram";
+const age = 21;
+
+const message =  `I LOVE YOU  BOBBY 🫶🫀..You are the best thing that happened in my life 😘🫂.
+
+                  There are so many things I want to say today, but my heart feels heavier than my words😭..
+                  I still remember how everything started with us… those chats🫣💌, those small glances, those silent understandings, the little moments that slowly became my whole world. 
+                  I never imagined that someone could become so important to me without me even realizing when it happened.💜🖤
+                  
+                  
+                  Back then, we were almost 2000 kilometers apart. Different places, different routines, different cities… 
+                  yet somehow I always felt you close to me🫂. 
+                  Distance never really felt like distance when it came to you💘. 
+                  A call, a message, even a simple “hmm”, "ahaha" from you used to make my entire day better.
+                  
+                  And now…
+                  it’s strange.
+                  
+                  We are just 2 kilometers away.
+                  So close.
+                  Yet we can’t meet.😶
+                  Because of situations, restrictions, circumstances we can’t control.
+
+                  It hurts in a different way.
+                  
+                  When we were far, I used to tell myself, 
+                  “One day we’ll be closer.”Now we are closer… but still not close enough.😣🙃💔
+
+                  Still, even with all this, one thing has never changed — my feelings for you😽🥵🫦🫂.
+                  
+                  I have loved you for years. Not loudly. Not dramatically. But deeply. Silently. 
+                  Constantly❤️‍🩹.
+                  Every gift I gave you in college, every letter, every small surprise… none of them were just things.
+                  They were pieces of my heart. And even today, this small website is just another piece of me reaching you🥰🤩.
+                  
+                  Maybe I can’t stand next to you today🙂.
+                  Maybe I can’t see your smile in person.
+                  Maybe I can’t celebrate with you the way I want to🙌.
+                  
+                  But please know this —No distance, no restriction, no situation has ever reduced what I feel for you.
+                  Happy Birthday, my Bangaram.
+
+                  Even if I’m not beside you physically, I am always with you — in every memory, every heartbeat, every silent prayer.
+                  I love you.
+                  Yesterday.
+                  Today.
+                  And in every version of tomorrow. 💖💖`;
+</script>
+<!-- 🎉 INTRO SCREEN -->
+<div id="intro">
+  
+
+    <h1 class="birthday-text">🧿Wish you a Very Happy Birthday Nanna....😘❤️‍🩹💗
+        love you love you love youuuuuuuuu😘🫀🫶🤩💜🫂💘🧿
+    </h1>
+    <button onclick="enterSite()">Open My Heart 💟💌</button>
+</div>
+
+
+<div id="mainContent" style="display:none;">
+    <div class="card">
+
+    <h1>🎉 Happy Birthday <span id="name"></span> 🎂</h1>
+    <p>Welcome to <span id="age"></span>!</p>
+  <p id="customMessage" style="white-space: pre-line;"></p>
+
+
+    <button onclick="startSurprise()">Click for your moments and my happiness🫂 ✨</button>
+
+    <div id="surprise">
+       
+
+        <div class="slideshow" id="gallery"></div>
+
+        
+    </div>
+</div>
+
+<!-- Background Music -->
+  <audio id="bgMusic" src="music/perfect.mp3" preload="auto"></audio>
+
+
+
+<script>
+    function enterSite() {
+    document.getElementById("intro").style.display = "none";
+    document.getElementById("mainContent").style.display = "block";
+}
+
+document.getElementById("name").innerText = name;
+document.getElementById("age").innerText = age;
+document.getElementById("customMessage").innerText = message;
+
+const totalPics = 60; // 👈 Change this number if needed
+
+const gallery = document.getElementById("gallery");
+
+for (let i = 1; i <= totalPics; i++) {
+    let img = document.createElement("img");
+    img.src = "photos/pic" + i + ".jpeg";
+
+    gallery.appendChild(img);
+}
+
+let current = 0;
+function showSlides() {
+    const slides = document.querySelectorAll(".slideshow img");
+
+    slides.forEach(slide => {
+        slide.style.display = "none";
+    });
+
+    current++;
+    if (current > slides.length) current = 1;
+
+    slides[current - 1].style.display = "block";
+
+    setTimeout(showSlides, 2500);
+}
+
+
+function startSurprise() {
+    document.getElementById("surprise").style.display = "block";
+    document.getElementById("bgMusic").play();
+    showSlides();
+    createHearts();
+}
+
+function createHearts() {
+    setInterval(() => {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "💖";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (Math.random() * 20 + 20) + "px";
+        document.body.appendChild(heart);
+
+        setTimeout(() => heart.remove(), 6000);
+    }, 300);
+}
+</script>
+
+    </div>
+</div>
+
+</body>
+</html>
